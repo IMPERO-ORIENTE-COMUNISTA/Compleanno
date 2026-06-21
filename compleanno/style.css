@@ -1,0 +1,245 @@
+﻿:root {
+  --background-start: #f9d6ff;
+  --background-end: #fff3b0;
+  --text-dark: #2b0e45;
+  --accent: #ff4fb3;
+  --shadow: rgba(0, 0, 0, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, var(--background-start), var(--background-end));
+  overflow-x: hidden;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+}
+
+.page-bg {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.85), transparent 30%),
+              radial-gradient(circle at bottom right, rgba(255, 120, 180, 0.35), transparent 25%);
+  pointer-events: none;
+}
+
+.hero,
+.balloons-screen,
+.dedication-screen {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.title-group {
+  max-width: 700px;
+  margin-bottom: 40px;
+}
+
+.small-text {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8d4b8d;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  line-height: 0.9;
+  letter-spacing: 0.03em;
+  color: #6f1d8d;
+  text-shadow: 0 12px 30px rgba(111, 29, 141, 0.22);
+}
+
+.subtitle {
+  margin: 18px auto 0;
+  max-width: 520px;
+  font-size: 1.15rem;
+  color: #4c2477;
+}
+
+.start-button {
+  border: none;
+  cursor: pointer;
+  padding: 18px 42px;
+  background: linear-gradient(135deg, #ff7eb3, #ffdfba);
+  color: #421f61;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 16px 40px rgba(142, 63, 133, 0.22);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.start-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 50px rgba(142, 63, 133, 0.28);
+}
+
+.balloons-screen {
+  gap: 24px;
+}
+
+.balloons-title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: #581f84;
+  margin-bottom: 14px;
+}
+
+.balloons-container {
+  position: relative;
+  width: min(100%, 900px);
+  height: 520px;
+  border-radius: 36px;
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: 0 20px 60px rgba(56, 27, 88, 0.12);
+  overflow: hidden;
+}
+
+.balloon {
+  position: absolute;
+  width: 86px;
+  height: 110px;
+  border-radius: 50% 50% 50% 50%;
+  transform-origin: center bottom;
+  cursor: pointer;
+  transition: transform 0.4s ease, opacity 0.25s ease;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 12px;
+}
+
+.balloon::before {
+  content: '';
+  position: absolute;
+  bottom: -18px;
+  width: 4px;
+  height: 40px;
+  background: rgba(80, 40, 120, 0.7);
+  border-radius: 2px;
+}
+
+.balloon::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50% 50% 0 50%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: rotate(-30deg);
+}
+
+.balloon.pop {
+  opacity: 0;
+  transform: scale(0.5) translateY(-40px);
+}
+
+.balloons-counter {
+  margin: 0;
+  font-size: 1rem;
+  color: #502d6b;
+}
+
+.dedication-screen {
+  padding: 40px 20px;
+}
+
+.dedication-card {
+  max-width: 780px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 36px;
+  padding: 34px 32px;
+  box-shadow: 0 28px 80px rgba(86, 44, 119, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+}
+
+.dedication-text {
+  margin: 24px 0 0;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #3b1d5a;
+  text-align: left;
+}
+
+.music-box {
+  margin-top: 32px;
+}
+
+.music-label {
+  margin: 0 0 10px;
+  font-weight: 700;
+  color: #821d94;
+}
+
+.music-player {
+  width: 100%;
+  min-height: 230px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #000;
+}
+
+.music-note {
+  margin: 12px 0 0;
+  font-size: 0.95rem;
+  color: #614070;
+}
+
+.playlist {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.playlist p {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.playlist ul {
+  list-style: disc;
+  padding-left: 24px;
+  margin: 0;
+}
+
+.playlist a {
+  color: #8c2578;
+  text-decoration: none;
+}
+
+.playlist a:hover {
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .balloon {
+    width: 70px;
+    height: 90px;
+  }
+
+  .balloons-container {
+    height: 420px;
+  }
+}

@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buon Compleanno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Permanent+Marker&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="hero" id="introScreen">
+    <div class="title-group">
+      <p class="small-text">Per il tuo 17° compleanno</p>
+      <h1>BUON COMPLEANNO</h1>
+      <p class="subtitle">Un giorno colorato per una ragazza speciale</p>
+    </div>
+    <button class="start-button" id="startButton">Inizia</button>
+  </main>
+
+  <section class="balloons-screen hidden" id="balloonsScreen">
+    <p class="balloons-title">Clicca sui palloncini per farli scoppiare!</p>
+    <div class="balloons-container" id="balloonContainer"></div>
+    <p class="balloons-counter" id="balloonsCounter">Palloncini scoppiati: 0 / 17</p>
+  </section>
+
+  <section class="dedication-screen hidden" id="dedicationScreen">
+    <div class="dedication-card">
+      <h2>BUON COMPLEANNO</h2>
+      <p class="dedication-text">Amore mio, oggi è il tuo giorno e voglio dirti quanto sei speciale. Sei la mia gioia, la mia forza e la mia ispirazione. Grazie per ogni sorriso, per ogni momento e per ogni infinito sogno che condividiamo insieme.
+        <br><br>Buon 17° compleanno: che questo nuovo anno sia pieno di magia, musica e felicità. Ti amo oltre le parole.</p>
+      <div class="music-box">
+        <p class="music-label">Musica a sorpresa</p>
+        <div class="music-player" id="musicPlayer"></div>
+        <p class="music-note">La musica cambia a caso da una selezione speciale.</p>
+      </div>
+      <div class="playlist">
+        <p>Playlist consigliate:</p>
+        <ul>
+          <li><a href="https://music.youtube.com/playlist?list=PL3oW2tjiIxvQeTVYF4tjF9sNQx1ZcYh9_" target="_blank" rel="noopener">Playlist romantica</a></li>
+          <li><a href="https://music.youtube.com/playlist?list=PL4fGSI1pDJn5E8V_6G6pdp6K9ZpF8vN1K" target="_blank" rel="noopener">Playlist festa</a></li>
+          <li><a href="https://music.youtube.com/playlist?list=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI" target="_blank" rel="noopener">Playlist dolce</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
