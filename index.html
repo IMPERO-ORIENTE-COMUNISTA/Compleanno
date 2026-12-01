@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+ <meta name="robots" content="noindex, nofollow">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buon Compleanno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Permanent+Marker&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="hero" id="introScreen">
+    <div class="title-group">
+      <p class="small-text">Per il tuo 17° compleanno!!!!</p>
+      <h1 class="rainbow-title">
+        <span class="line"><span class="letter">B</span><span class="letter">U</span><span class="letter">O</span><span class="letter">N</span></span>
+        <span class="line"><span class="letter">C</span><span class="letter">O</span><span class="letter">M</span><span class="letter">P</span><span class="letter">L</span><span class="letter">E</span><span class="letter">A</span><span class="letter">N</span><span class="letter">N</span><span class="letter">O</span><span class="letter">!!</span></span>
+      </h1>
+      <p class="subtitle">Spero che passi una giornata meravigliosa! :)</p>
+    </div>
+    <button class="start-button" id="startButton">Inizia</button>
+  </main>
+
+  <section class="balloons-screen hidden" id="balloonsScreen">
+    <p class="balloons-title">Questi sono i palloncini per il tuo compleanno!</p>
+    <p class="balloons-instruction">(Anche se non sembrano ma shhh) Falli scoppiare!</p>
+    <div class="balloons-container" id="balloonContainer"></div>
+    <p class="balloons-counter" id="balloonsCounter">Palloncini scoppiati: 0 / 17</p>
+  </section>
+
+<section class="dedication-screen hidden" id="dedicationScreen">
+    
+    <div id="blurContainer" class="blur-wrapper">
+      <div class="dedication-card">
+        <h2>BUON COMPLEANNO!!!!!!!</h2>
+        <p class="dedication-text">Buonnnngiornooo Fragolinaaa, come staiii spero bene.Ti che è sta roba che ho fatto forse.Questo è un sito che ho fatto per
+           il tuo compleanno,
+           un piccolo pensierino che è da un pò che ci lavoro.
+          <br><br>Volevo farti gli auguri di compleanno cosi, 1) Perchè forse ho qualche problemino mentale a fare ste cose 2) Spero ti piaccia 
+          3) Perchè ti voglio bene e essendo che son in culo ai lupi e non posso venire a farti i auguri di persona te li faccio cosi.
+          Quindi due cose o forse di piu non so contare,prima cosa ho fatto una playlist di canzoni che mi mi fanno pensare a te come testo e come vibes e altro,non sono tantissime
+          però si dice meglio poche ma buone no? poi ho fatto un mini player musciale con una parte delle canzoni della playlist e poi poi ho fatto anche una sorta di giochini coi palloncini
+          perchè le avevo disegnate per la parte iniziale del sito e mi sembrava bello riutilizzarlo ancora dopo nel sito vero e proprio.
+          Apparte i dettagli tecnici sono qua per scirverti che ti voglio tanto tanto bebne e che spero tu possa passare una giornata bellissima e 
+          che ti possa divertire.
+          <br><br>
+          Ti voglio tanto bene,  ho pensato a te ultimamente,anzi ti penso sempre e mi sono ricordato tutte le cose che sono successe tra noi.
+          Ci siamo visti a marzo ed me lo ricordo come un sogno quel giorno, un sogno che sembra che sia successo una vita e che sembra che sia successo ieri.
+          Mi manca poterti sentire effetivamente vicina, anche se letteralmente ci scriviamo ogni giorno però hai ragione la distanza si sente.
+          Penso ancora a quando ti ho detto che eri bellisima li alla fontana, e che in quel momento mi sembra che eri diventato tutto ad un tratto rosso fuoco,
+          e dopo un po ti avevo chiesto come stavi e mi hai detto si sto bene.
+          Posso dire che il quel momento ero perso, ero in un altro mondo mentre ti guardavo perchè eri bella bellissima e il tempo nella mia testa
+          si era fermata e c'ero solo io e te che ci stavamo guardando e rivivo quel momento quando penso a te.
+          Ti voglio tantissimo bene e ti voglio dire che sei wow per per wow intendo che sei simpatica,sei bella, sei intelligente, sei gentile(anche se mi bullizzi ma shh dettagli),
+           sei una persona che mi fa stare bene e che mi fa sorridere e che mi fa sentire bene.
+          E nientevolevo concludere questo papiro perchè so che se continuo a scrivere cosi tanto mi meni.
+          Allora allora spero che, parlando seriamente, tu possa realizzare tutte le cose che desideri
+          che tu possa essere felice e te lo auguro con tutto il mio cuore perchè sei una persona importantissima per me.
+          <br>Spero che ci rivedremmo presto cosi possa stringerti in un forte abbraccioe  di non lasciarti piu, ridere insieme
+          e schivare cose che mi tiri(AHHAHAHAHAH).
+          <br>Ti voglio bene e anche se sono distante geograficamente io ci osno sempre per te, che tu abbia freddo o male io sarò qui a supoortarti 
+          telepaticamente perchè ci tengo a te e sono felice di averti nella mia vita.
+          <br>E quindi concludo finalmente dicendo che TI VOGLIO TANTO TANTO BENE e che ti devi godere sta giornata ed essere felice perchè sei bellissima quando sorridi.
+
+
+          <br><br>Buon 17° compleanno Fragolinnaaaa!! Ti mando un forte abbraccio mwahh.</p>
+        <div class="music-box">
+          <p class="music-label">Roulette Canzoni<br>(LET'S GO GAMBLING RAHHHHH)</p>
+          <h3 class="track-title" id="trackTitle">Nessuna traccia riprodotta</h3>
+          <div class="music-player" id="musicPlayer"></div>
+          <button class="change-song-button" id="changeSongButton" type="button">Cambia Canzone</button>
+          <div class="playlist">
+            <p>Ascolta la playlist quando vuoi:</p>
+            <a class="playlist-link" href="https://music.youtube.com/playlist?list=PL-yKzKXK8f47EPaI7PcPVyTcXCf8bDYyN" target="_blank" rel="noopener">Playlist Fragolina</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" id="toggleArcadeBtn" class="arcade-toggle-btn">🕹️</button>
+
+    <div id="arcadePanelRight" class="arcade-panel-right">
+      <h3>🕹️Tanti Palloncini!!</h3>
+      
+      <div class="arcade-hud">
+        <div>Tempo: <span id="arcadeTimer">0s</span></div>
+        <div>Punti: <span id="arcadeScore">0</span></div>
+      </div>
+
+      <button type="button" id="stopSingleGameBtn" class="change-song-button stop-single-btn hidden">⏹️ Termina Gioco</button>
+
+      <div class="arcade-options">
+        <button type="button" id="game1Btn" class="change-song-button game-btn">🎈 1.SHOT</button>
+        <button type="button" id="game2Btn" class="change-song-button game-btn">🚀 2.UP</button>
+        <button type="button" id="game3Btn" class="change-song-button game-btn">➡️ 3.ORIZZONTAL</button>
+      </div>
+
+      <div id="arcadeGameOver" class="hidden">
+        <h4>FINE</h4>
+        <p>Punteggio totale: <strong id="finalScoreText">0</strong> punti!!</p>
+      </div>
+
+      <button type="button" id="endArcadeBtn" class="change-song-button end-btn">🏁Fine</button>
+    </div>
+
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
