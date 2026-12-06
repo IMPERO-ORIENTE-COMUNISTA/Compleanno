@@ -1,4 +1,4 @@
-﻿const startButton = document.getElementById('startButton');
+const startButton = document.getElementById('startButton');
 const introScreen = document.getElementById('introScreen');
 const balloonsScreen = document.getElementById('balloonsScreen');
 const balloonContainer = document.getElementById('balloonContainer');
@@ -60,14 +60,39 @@ let poppedCount = 0;
 const balloonPositions = [];
 let currentTrack = null;
 let availableTrackIndexes = [];
+// Percorso principale del progetto.
+// Funziona anche quando il sito è pubblicato su GitHub Pages.
+const PROJECT_BASE_URL = new URL('./', document.currentScript.src);
 
+function assetUrl(path) {
+  return new URL(path, PROJECT_BASE_URL).href;
+}
 function playTrack(track) {
   const playerContainer = document.getElementById('musicPlayer');
-  playerContainer.innerHTML = '<audio id="audioPlayer" controls autoplay preload="auto" style="width:100%;"></audio>';
+
+  playerContainer.innerHTML = `
+    <audio id="audioPlayer" controls preload="metadata" style="width:100%;">
+      Il tuo browser non supporta la riproduzione audio.
+    </audio>
+  `;
+
   const audioElement = document.getElementById('audioPlayer');
-  audioElement.src = encodeURI(track.src);
-  audioElement.play().catch(() => {});
-  document.getElementById('trackTitle').textContent = track.title;
+  const titleElement = document.getElementById('trackTitle');
+
+  titleElement.textContent = track.title;
+
+  audioElement.onerror = () => {
+    titleElement.textContent = `Impossibile caricare: ${track.title}`;
+    console.error('Errore caricamento audio:', audioElement.src);
+  };
+
+  // Percorso corretto anche su GitHub Pages
+  audioElement.src = assetUrl(track.src);
+  audioElement.load();
+
+  audioElement.play().catch(error => {
+    console.info('Premi Play nel lettore musicale.', error);
+  });
 }
 
 function playRandomTrack() {
@@ -121,7 +146,7 @@ function createBalloon(index) {
   balloon.dataset.index = index;
 
   const selectedImage = balloonImages[Math.floor(Math.random() * balloonImages.length)];
-  balloon.style.backgroundImage = `url('${selectedImage}')`;
+  balloon.style.backgroundImage = `url("${assetUrl(selectedImage)}")`;
 
   balloon.addEventListener('click', () => popBalloon(balloon));
 
@@ -135,7 +160,7 @@ function popBalloon(balloon) {
   poppedCount += 1;
   balloonsCounter.textContent = `Palloncini scoppiati: ${poppedCount} / 17`;
 
-  const popSound = new Audio('music/pop.mp3');
+  const popSound = new Audio(assetUrl('music/pop.mp3'));
   popSound.volume = 0.6;
   popSound.play().catch(() => {});
 
@@ -198,7 +223,7 @@ function startBalloonStorm() {
     stormBalloon.className = 'storm-balloon';
     
     const selectedImage = balloonImages[Math.floor(Math.random() * balloonImages.length)];
-    stormBalloon.style.backgroundImage = `url('${selectedImage}')`;
+    stormBalloon.style.backgroundImage = `url("${assetUrl(selectedImage)}")`;
     
     // Posizionamento laterale sicuro per schermi mobile
     const safeLeft = Math.random() * (85 - 15) + 15;
@@ -229,7 +254,7 @@ function startBalloonStorm() {
         clearTimeout(autoBurstTimeout);
       }
 
-      const popSound = new Audio('music/pop.mp3');
+      const popSound = new Audio(assetUrl('music/pop.mp3'));
       popSound.volume = 0.4; 
       popSound.play().catch(() => {});
 
@@ -391,7 +416,7 @@ function startArcadeCountdown(onEndCallback) {
 }
 
 function arcadePopEffect(balloon, selectedImage, isStatic = false) {
-  const popSound = new Audio('music/pop.mp3');
+  const popSound = new Audio(assetUrl('music/pop.mp3'));
   popSound.volume = 0.4;
   popSound.play().catch(() => {});
 
@@ -447,7 +472,7 @@ function spawnStaticArcadeBalloon() {
   balloon.style.transform = `translate(-50%, -50%) scale(1.1)`;
   
   const selectedImage = balloonImages[Math.floor(Math.random() * balloonImages.length)];
-  balloon.style.backgroundImage = `url('${selectedImage}')`;
+  balloon.style.backgroundImage = `url("${assetUrl(selectedImage)}")`;
 
   const trigger = (e) => {
     e.preventDefault();
@@ -480,7 +505,7 @@ function startMiniGame2() {
     const balloon = document.createElement('div');
     balloon.className = 'storm-balloon';
     const selectedImage = balloonImages[Math.floor(Math.random() * balloonImages.length)];
-    balloon.style.backgroundImage = `url('${selectedImage}')`;
+    balloon.style.backgroundImage = `url("${assetUrl(selectedImage)}")`;
     
     const safeLeft = Math.random() * (85 - 15) + 15;
     balloon.style.left = `${safeLeft}%`;
@@ -515,7 +540,7 @@ function startMiniGame3() {
     const balloon = document.createElement('div');
     balloon.className = 'horizontal-balloon';
     const selectedImage = balloonImages[Math.floor(Math.random() * balloonImages.length)];
-    balloon.style.backgroundImage = `url('${selectedImage}')`;
+    balloon.style.backgroundImage = `url("${assetUrl(selectedImage)}")`;
     
     const safeTop = Math.random() * (80 - 15) + 15;
     balloon.style.top = `${safeTop}%`;
