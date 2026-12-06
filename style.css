@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --background-start: #f9d6ff;
   --background-end: #fff3b0;
   --text-dark: #2b0e45;
@@ -155,12 +155,11 @@ h2 {
   padding: 0;
   border: none;
   background-color: transparent;
-  background-image: url('./immagini/palloncino_rosso_Background%20Removal.png');
+  background-image: none;
   /* scale the PNG to fill the height while preserving aspect ratio (prevents squashed look) */
   background-size: auto 100%;
   background-repeat: no-repeat;
   /* position the graphic so the balloon head is centered and the string starts near the bottom */
-  /* position so balloon head is centered and string begins near bottom */
   background-position: center 8%;
   appearance: none;
   -webkit-appearance: none;
@@ -224,21 +223,6 @@ h2 {
     opacity: 0;
     transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(0.3);
   }
-}
-
-
-@keyframes float {
-  from {
-    transform: translate(-50%, -50%) translateY(0px) rotate(0deg);
-  }
-  to {
-    transform: translate(-50%, -50%) translateY(-12px) rotate(5deg);
-  }
-}
-
-.balloon.pop {
-  opacity: 0;
-  transform: scale(0.5) translateY(-40px);
 }
 
 .balloons-counter {
@@ -351,9 +335,9 @@ h2 {
     height: 420px;
   }
 }
+
 /* Quando lo schermo è largo 600px o meno (come i telefoni) */
 @media (max-width: 600px) {
-  
   /* Rimpicciolisci il titolo grande (cambia la classe con la tua) */
   .titolo-buon-compleanno {
     font-size: 2.5rem; /* oppure usa i pixel, es. 28px */
@@ -372,9 +356,9 @@ h2 {
     padding-top: 50px;
   }
 }
+
 /* Quando lo schermo è largo 600px o meno (come i telefoni) */
 @media (max-width: 600px) {
-  
   .rainbow-title {
     font-size: 2.2rem !important; /* Rimpicciolisce il font per farlo entrare */
     width: 100% !important;        /* Permette al testo di andare a capo se necessario */
@@ -395,39 +379,7 @@ h2 {
     padding-top: 60px !important; /* Spinge tutto leggermente più in basso dal bordo superiore */
   }
 }
-/* Stili per l'orda di palloncini finale */
-/* Stili ottimizzati per l'orda con scoppio automatico */
-.storm-balloon {
-  position: fixed;
-  bottom: -150px; /* Parte da sotto lo schermo */
-  width: 75px;    /* Leggermente più piccolini per l'effetto orda */
-  height: 105px;
-  pointer-events: none; 
-  z-index: 9999; 
-  background-size: auto 100%;
-  background-repeat: no-repeat;
-  background-position: center bottom;
-  /* cubic-bezier dà una spinta iniziale fluida verso l'alto */
-  animation: fly-up-storm linear forwards;
-}
 
-@keyframes fly-up-storm {
-  0% {
-    transform: translateY(0) rotate(0deg);
-    opacity: 0;
-  }
-  8% {
-    opacity: 1; /* Diventa subito visibile */
-  }
-  90% {
-    opacity: 1;
-  }
-  100% {
-    /* Arriva quasi in cima allo schermo prima di essere distrutto dal JavaScript */
-    transform: translateY(calc(-100vh - 120px)) rotate(var(--rand-rot, 10deg));
-    opacity: 1;
-  }
-}
 /* Transizione fluida in entrata per la schermata della dedica */
 .fade-in-transition {
   animation: smoothFadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
@@ -493,6 +445,7 @@ h2 {
     opacity: 1;
   }
 }
+
 /* --- STILI PER IL PANNELLO MINI-GIOCHI A TENDINA --- */
 .arcade-toggle-btn {
   position: fixed;
@@ -510,6 +463,7 @@ h2 {
   z-index: 10001;
   transition: transform 0.2s ease;
 }
+
 .arcade-toggle-btn:active {
   transform: scale(0.95);
 }
@@ -576,6 +530,7 @@ h2 {
   text-align: center;
   width: 100%;
 }
+
 /* Contenitore gestito da JS per la sfocatura */
 .blur-wrapper {
   width: 100%;
@@ -625,6 +580,7 @@ h2 {
   top: -35px; bottom: -35px; left: -35px; right: -35px;
   border-radius: 50%; background: transparent;
 }
+
 @keyframes fly-right-storm {
   0% {
     transform: translateY(-50%) translateX(0) rotate(0deg) scale(var(--scale, 1));
