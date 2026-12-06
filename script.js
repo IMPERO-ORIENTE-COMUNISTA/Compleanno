@@ -13,39 +13,16 @@ const balloonImages = [
 ];
 
 const musicFiles = [
-  'music/12 to 12 [sombr].mp3',
-  'music/All I Wanted [Panamore].mp3',
-  'music/ANGELS [Chase Atlantic].mp3',
-  'music/Arms Around You (feat. Maluma & Swae Lee).mp3',
-  'music/Baby I\'m Yours [Artic Monkeys].mp3',
-  'music/Blink [Corbyn Besson].mp3',
   'music/BLUE [Billie Eilish].mp3',
-  'music/come closer [sombr].mp3',
-  'music/dance with me [Lucidbeatz].mp3',
-  'music/DIE FOR ME [Chase atlantic].mp3',
-  'music/DJ Got Us Fallin\' In Love [Usher].mp3',
-  'music/face to face [Alice Shone].mp3',
-  'music/GIRLS [The Kid LAROI].mp3',
-  'music/Good Luck, Babe! [Champell Roan].mp3',
-  'music/HER [Chase Atlantic].mp3',
-  'music/her [JVKE].mp3',
-  'music/i like the way you kiss me [Artemas].mp3',
+  'music/Baby I\'m Yours [Artic Monkeys].mp3',
   'music/I Wanna Be Yours [Artic Monkeys].mp3',
-  'music/if u think i\'m pretty [Artemas].mp3',
-  'music/Love Me Not [Ravyn Lenae].mp3',
-  'music/Maui Wowie [Kid Cudi].mp3',
-  'music/Mmm Yeah [Austin Mahore].mp3',
-  'music/Moonlight [Chase Atlantic].mp3',
   'music/My Love Mine All Mine [Mitski].mp3',
   'music/NIGHTS LIKE THIS [The Kid LAROI].mp3',
-  'music/Pretty Girl [Clairo].mp3',
   'music/R U Mine[Artic Monkeys].mp3',
   'music/Right Here [Chase Atlantic].mp3',
   'music/Shut up My Moms Calling [Hotel Ugly].mp3',
-  'music/southbound [Artemas].mp3',
-  'music/this is what falling in love feels like [JVKE].mp3',
-  'music/Until I Found You [Stephen Sanchez].mp3',
-  'music/YOU [Chase Atlantic].mp3'
+  'music/her [JVKE].mp3',
+  'music/southbound [Artemas].mp3'
 ];
 
 const audioTracks = musicFiles.map((src) => ({
